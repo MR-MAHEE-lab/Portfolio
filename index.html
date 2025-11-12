@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mahmudur Rahman Mahee | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      // Navbar Toggle Script
+      function toggleMenu() {
+        const menu = document.getElementById("mobile-menu");
+        menu.classList.toggle("hidden");
+      }
+    </script>
+  </head>
+
+  <body class="bg-black text-gray-200 font-sans">
+    <!-- Navbar -->
+    <header class="bg-gray-900 shadow-md fixed w-full z-10">
+      <div class="max-w-6xl mx-auto flex justify-between items-center py-4 px-6">
+        <h1 class="text-2xl font-bold text-blue-400">Mahmudur Rahman Mahee</h1>
+
+        <!-- Desktop Menu -->
+        <nav class="hidden md:flex space-x-6">
+          <a href="#about" class="hover:text-blue-400">About</a>
+          <a href="#skills" class="hover:text-blue-400">Skills</a>
+          <a href="#education" class="hover:text-blue-400">Education</a>
+          <a href="#projects" class="hover:text-blue-400">Projects</a>
+          <a href="#contact" class="hover:text-blue-400">Contact</a>
+        </nav>
+
+        <!-- Mobile Menu Button -->
+        <button
+          onclick="toggleMenu()"
+          class="md:hidden text-blue-400 focus:outline-none"
+          aria-label="Toggle Menu"
+        >
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-7 h-7">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 5.25h16.5M3.75 12h16.5M3.75 18.75h16.5"/>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Mobile Menu -->
+      <nav id="mobile-menu" class="hidden bg-gray-800 md:hidden flex-col space-y-2 py-3 px-6">
+        <a href="#about" class="block hover:text-blue-400">About</a>
+        <a href="#skills" class="block hover:text-blue-400">Skills</a>
+        <a href="#education" class="block hover:text-blue-400">Education</a>
+        <a href="#projects" class="block hover:text-blue-400">Projects</a>
+        <a href="#contact" class="block hover:text-blue-400">Contact</a>
+      </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="pt-32 pb-16 bg-gradient-to-r from-black via-gray-900 to-blue-900 text-white text-center px-4">
+      <div class="max-w-3xl mx-auto">
+        <div class="flex justify-center">
+          <div class="w-48 h-48 rounded-full border-4 border-blue-400 overflow-hidden">
+            <img
+              src="image/mahee.jpg"
+              alt="Mahmudur Rahman Mahee"
+              class="w-full h-full object-cover"
+              style="object-position: top center;"
+            />
+          </div>
+        </div>
+
+        <h2 class="text-3xl sm:text-4xl font-bold mb-2 text-blue-400">
+          Frontend Web Developer
+        </h2>
+        <p class="text-base sm:text-lg text-gray-300">
+          Passionate MERN Frontend Developer & Intern at BdCalling Academy.
+        </p>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 bg-gray-900 px-4">
+      <div class="max-w-5xl mx-auto">
+        <h2 class="text-3xl font-bold text-center mb-8 text-blue-400">About Me</h2>
+        <div class="grid md:grid-cols-2 gap-10 items-center">
+          <div>
+            <p class="text-lg leading-relaxed text-gray-300">
+              My goal is to work in an organization where I can explore my full
+              potential and contribute to quality and growth-oriented projects.
+              I aim to develop a dynamic and challenging career that reflects my
+              skills and passion for web development.
+            </p>
+          </div>
+          <div class="bg-gray-800 p-6 rounded-lg shadow-lg">
+            <h3 class="text-xl font-semibold mb-3 text-blue-400">Personal Info</h3>
+            <ul class="space-y-2 text-gray-300 text-sm sm:text-base">
+              <li><strong>Name:</strong> Mahmudur Rahman Mahee</li>
+              <li><strong>Date of Birth:</strong> 26/12/2003</li>
+              <li><strong>Gender:</strong> Male</li>
+              <li><strong>Status:</strong> Unmarried</li>
+              <li><strong>Nationality:</strong> Bangladesh</li>
+              <li><strong>Location:</strong> Narayanpur, Chatkhil, Noakhali</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-16 bg-black px-4">
+      <div class="max-w-5xl mx-auto">
+        <h2 class="text-3xl font-bold text-center mb-8 text-blue-400">Skills & Capabilities</h2>
+        <div class="grid md:grid-cols-2 gap-8">
+          <div class="bg-gray-900 p-6 rounded-lg shadow-lg">
+            <h3 class="text-xl font-semibold mb-3 text-blue-400">Technical Skills</h3>
+            <ul class="list-disc list-inside space-y-2 text-gray-300 text-sm sm:text-base">
+              <li>HTML5, CSS3, Tailwind CSS</li>
+              <li>JavaScript, React.js, Bootstrap</li>
+              <li>MS Word, Excel, PowerPoint</li>
+              <li>Internet Browsing, Email</li>
+            </ul>
+          </div>
+          <div class="bg-gray-900 p-6 rounded-lg shadow-lg">
+            <h3 class="text-xl font-semibold mb-3 text-blue-400">Capabilities</h3>
+            <ul class="list-disc list-inside space-y-2 text-gray-300 text-sm sm:text-base">
+              <li>Energetic, hardworking, goal-oriented</li>
+              <li>Ability to plan, organize, lead, and control</li>
+              <li>Enjoy working under pressure</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="py-16 bg-gray-900 px-4">
+      <div class="max-w-5xl mx-auto">
+        <h2 class="text-3xl font-bold text-center mb-8 text-blue-400">Education</h2>
+        <div class="space-y-6">
+          <div class="p-6 bg-gray-800 rounded-lg shadow-lg">
+            <h3 class="text-xl font-semibold text-blue-400">Diploma in Engineering (CMT)</h3>
+            <p class="text-gray-300 mt-2 text-sm sm:text-base">
+              <strong>Institute:</strong> Bhola Polytechnic Institute<br />
+              <strong>Duration:</strong> 2022 – Present (8th Semester Running)<br />
+              <strong>Board:</strong> BTEB, Dhaka<br />
+              <strong>Expected Completion:</strong> 2026
+            </p>
+          </div>
+          <div class="p-6 bg-gray-800 rounded-lg shadow-lg">
+            <h3 class="text-xl font-semibold text-blue-400">Secondary School Certificate (S.S.C)</h3>
+            <p class="text-gray-300 mt-2 text-sm sm:text-base">
+              <strong>Institute:</strong> Sompara High School<br />
+              <strong>Group:</strong> Science<br />
+              <strong>Passing Year:</strong> 2021<br />
+              <strong>Board:</strong> Cumilla
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-16 bg-black px-4">
+      <div class="max-w-6xl mx-auto">
+        <h2 class="text-3xl font-bold text-center mb-8 text-blue-400">My Projects</h2>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+          <!-- Project 1 -->
+          <div class="bg-gray-900 rounded-lg shadow-lg overflow-hidden">
+            <a href="https://preeminent-piroshki-628758.netlify.app" target="_blank">
+              <img src="image/Screenshot 2025-11-10 134740.png" alt="Project 1" class="w-full h-48 object-cover" />
+              <div class="p-4">
+                <h3 class="font-semibold text-lg mb-2 text-blue-400">
+                  Project 1: Preeminent Piroshki Website
+                </h3>
+                <p class="text-gray-300 text-sm">Click to view the live project on Netlify.</p>
+              </div>
+            </a>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="bg-gray-900 rounded-lg shadow-lg overflow-hidden">
+            <a href="https://peaceful-entremet-f19e3d.netlify.app" target="_blank">
+              <img src="image/Screenshot 2025-11-10 140835.png" alt="Project 2" class="w-full h-48 object-cover" />
+              <div class="p-4">
+                <h3 class="font-semibold text-lg mb-2 text-blue-400">
+                  Project 2: Coffee Shop Website using React.js
+                </h3>
+                <p class="text-gray-300 text-sm">Click to view the live project on Netlify.</p>
+              </div>
+            </a>
+          </div>
+
+          <!-- Project 3 -->
+          <div class="bg-gray-900 rounded-lg shadow-lg overflow-hidden">
+            <a href="#" target="_blank">
+              <img src="image/Screenshot 2025-11-10 141729.png" alt="Project 3" class="w-full h-48 object-cover" />
+              <div class="p-4">
+                <h3 class="font-semibold text-lg mb-2 text-blue-400">
+                  Project 3: Clothing Shop Website using React.js
+                </h3>
+                <p class="text-gray-300 text-sm">Click to view the live project on Netlify.</p>
+              </div>
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 bg-gray-900 text-center px-4">
+      <div class="max-w-4xl mx-auto">
+        <h2 class="text-3xl font-bold mb-8 text-blue-400">Contact Me</h2>
+        <p class="text-base sm:text-lg text-gray-300 mb-6">
+          Feel free to reach out via email or check out my GitHub profile!
+        </p>
+        <p class="text-base sm:text-lg">
+          📧
+          <a href="mailto:mrmahi01683@gmail.com" class="text-blue-400 underline">mrmahi01683@gmail.com</a><br />
+          🌐
+          <a href="https://github.com/MR-MAHEE-lab" class="text-blue-400 underline">github.com/MR-MAHEE-lab</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black text-center py-4 border-t border-blue-500">
+      <p class="text-gray-400 text-sm sm:text-base">
+        &copy; 2025 Mahmudur Rahman Mahee. All rights reserved.
+      </p>
+    </footer>
+  </body>
+</html>
+
+
